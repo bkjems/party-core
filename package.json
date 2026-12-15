@@ -1,0 +1,10 @@
+{
+  "name": "@bkjems/party-core",
+  "version": "1.0.0",
+  "description": "Shared rooms, lobby, connection and UI pieces for phone party games on Cloudflare Workers",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
