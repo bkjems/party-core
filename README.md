@@ -9,6 +9,7 @@ Used by:
 - **Liar's Dice**: https://liarsdice.westons.org/ (`bkjems/liars-dice`)
 - **Ship, Captain & Crew**: https://crew.westons.org/ (`bkjems/ship-captain-crew`)
 - **Bank**: https://bank.westons.org/ (`bkjems/bank`)
+- **LCR**: https://lcr.westons.org/ (`bkjems/LCR`)
 
 Start a new game from **`bkjems/party-game-template`**.
 
