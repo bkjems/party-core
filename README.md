@@ -10,6 +10,8 @@ Used by:
 - **Ship, Captain & Crew**: https://crew.westons.org/ (`bkjems/ship-captain-crew`)
 - **Bank**: https://bank.westons.org/ (`bkjems/bank`)
 - **LCR**: https://lcr.westons.org/ (`bkjems/LCR`)
+- **Tenzi**: https://tenzi.westons.org/ (`bkjems/tenzi`), where everyone plays at once: see its README for
+  what that changes (`setPending` is released by any player's update)
 
 Start a new game from **`bkjems/party-game-template`**.
 
