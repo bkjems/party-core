@@ -12,6 +12,7 @@ Used by:
 - **LCR**: https://lcr.westons.org/ (`bkjems/LCR`)
 - **Tenzi**: https://tenzi.westons.org/ (`bkjems/tenzi`), where everyone plays at once: see its README for
   what that changes (`setPending` is released by any player's update)
+- **High Rollers**: https://highrollers.westons.org/ (`bkjems/high-rollers`)
 
 Start a new game from **`bkjems/party-game-template`**.
 
